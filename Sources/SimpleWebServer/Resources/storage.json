@@ -1,0 +1,17 @@
+[
+  {
+    "id": "id1",
+    "value": false,
+    "unit": "bool"
+  },
+  {
+    "id": "id2",
+    "value": 1,
+    "unit": "int"
+  },
+  {
+    "id": "id3",
+    "value": "string",
+    "unit": "string"
+  }
+]
