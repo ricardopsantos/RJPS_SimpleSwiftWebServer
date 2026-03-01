@@ -1,6 +1,6 @@
 # SimpleWebServer
 
-A lightweight Swift-based HTTP server built with **Swifter**, providing a basic REST API for managing `Item` objects persisted in a local JSON file.
+A lightweight Swift-based HTTP server built with **[Swifter](https://github.com/httpswift/swifter)**, providing a basic REST API for managing `Item` objects persisted in a local JSON file.
 
 This project is intentionally simple and self-contained, making it useful for local tooling, API prototyping, and learning server-side Swift with Swifter.
 
